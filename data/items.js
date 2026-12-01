@@ -150,6 +150,6 @@ const items = [
     current_price: 649,
     original_price: 974,
     discount: 33,
-  }
+  },
     
 ];
