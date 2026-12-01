@@ -103,7 +103,7 @@ const items = [
     },
     {
     id: '011',
-    item_image: 'https://assets.myntassets.com/assets/images/21496796/2023/12/20/220dab93-b792-4d23-89e0-282b7f5c3ebe1703053782353-ADIDAS-AEROREADY-Regular-Fit-Sports-T-shirt-2571703053781979-1.jpg',
+    item_image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjNkHeDttbc8JajF7cuCTPw17qTolr7F6zyGr_ZEXDLA&s=10',
     rating: { star: 4.5, noOfReviews: 1150 },
     company_name: 'Titan',
     item_name: 'Minimals Analog Watch',
@@ -113,7 +113,7 @@ const items = [
   },
   {
     id: '012',
-    item_image: 'https://assets.myntassets.com/assets/images/21496796/2023/12/20/220dab93-b792-4d23-89e0-282b7f5c3ebe1703053782353-ADIDAS-AEROREADY-Regular-Fit-Sports-T-shirt-2571703053781979-1.jpg',
+    item_image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0O4amfqt2O-XDu2VJ61n_-yxBPzBjfImTYSxJ5HQgKQ&s=10',
     rating: { star: 4.4, noOfReviews: 890 },
     company_name: 'Nike',
     item_name: 'Utility Elite Backpack',
@@ -123,7 +123,7 @@ const items = [
   },
   {
     id: '013',
-    item_image: 'https://assets.myntassets.com/assets/images/21496796/2023/12/20/220dab93-b792-4d23-89e0-282b7f5c3ebe1703053782353-ADIDAS-AEROREADY-Regular-Fit-Sports-T-shirt-2571703053781979-1.jpg',
+    item_image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrl7J-hKEc1kmFs_NMJ6FCyI7uKHQ-c1JEgXAl5g-rDw&s',
     rating: { star: 4.3, noOfReviews: 640 },
     company_name: 'Fastrack',
     item_name: 'Wayfarer Sunglasses',
@@ -133,7 +133,7 @@ const items = [
   },
   {
     id: '014',
-    item_image: 'https://assets.myntassets.com/assets/images/21496796/2023/12/20/220dab93-b792-4d23-89e0-282b7f5c3ebe1703053782353-ADIDAS-AEROREADY-Regular-Fit-Sports-T-shirt-2571703053781979-1.jpg',
+    item_image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzucvJMy_zurVJSkcZWCtW2_5cmLH8Uc3zwg9EYiiKA&s=10',
     rating: { star: 4.5, noOfReviews: 1020 },
     company_name: 'H&M',
     item_name: 'Zip-Through Hoodie',
@@ -143,7 +143,7 @@ const items = [
   },
   {
     id: '015',
-    item_image: 'https://assets.myntassets.com/assets/images/21496796/2023/12/20/220dab93-b792-4d23-89e0-282b7f5c3ebe1703053782353-ADIDAS-AEROREADY-Regular-Fit-Sports-T-shirt-2571703053781979-1.jpg',
+    item_image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-sIQK-MEURSCjwYA29M8Cc3iOYWrwdmHeBsngaEukGg&s',
     rating: { star: 4.2, noOfReviews: 780 },
     company_name: 'Puma',
     item_name: 'Core Bi-Fold Wallet',
