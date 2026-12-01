@@ -100,7 +100,7 @@ const items = [
         current_price: 1999,
         original_price: 3499,
         discount: 43
-    }
+    },
     {
     id: '011',
     item_image: 'https://assets.myntassets.com/assets/images/21496796/2023/12/20/220dab93-b792-4d23-89e0-282b7f5c3ebe1703053782353-ADIDAS-AEROREADY-Regular-Fit-Sports-T-shirt-2571703053781979-1.jpg',
